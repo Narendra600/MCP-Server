@@ -17,3 +17,26 @@ Practical Setup: Vikas started the hands-on session by creating a GKE (Google Ku
 Next Steps: After the cluster creation, the plan was to deploy Ollama as a Kubernetes Deployment with 8 GB memory and create a Service for it.
 
 The session emphasized hands-on learning over theory, encouraging participants to follow along on Google Cloud rather than just watching.
+
+
+
+
+
+
+Here is a summary of this meeting:
+
+The meeting titled "Project 9: Agentic AI - MCP k8s with Batch-45" was held on 28th December 2026 at 8AM IST. It was led by Vikas from CloudDevOpsHub with 23 participants.
+
+The main topics covered were:
+
+What is MCP (Model Context Protocol): Vikas explained that MCP is a centralized system that connects AI with multiple different data sources and applications. Instead of querying an AI model directly every time (which consumes tokens and increases cost), MCP acts as a centralized information hub. This reduces token consumption significantly. He used a simple analogy - like a WhatsApp group where one message reaches everyone, rather than sending individual messages.
+
+What is Kagent: Vikas introduced Kagent as an Agentic AI platform specifically built for Kubernetes, primarily for DevOps and platform engineers. It allows different AI agents to run inside Kubernetes, each with their own specific role, to perform complex operations, monitoring, and troubleshooting using natural language.
+
+Why Local AI Agent: The session focused on building a local AI agent rather than using cloud-based AI services, to keep sensitive data private, maintain control, and reduce recurring token costs.
+
+Practical Setup: The team started hands-on work on Google Cloud Platform (GCP). Steps included creating a GKE (Google Kubernetes Engine) zonal cluster with a single node to keep costs low, cloning the project repository, and preparing to install Ollama (an LLM tool, approximately 12GB in size) as a Kubernetes deployment with 8GB memory allocation.
+
+Key Tools Mentioned: Ollama for running local LLM models, Kagent for managing AI agents on Kubernetes, GCP/GKE for the cloud Kubernetes environment, and CRDs (Custom Resource Definitions) in Kubernetes.
+
+The session was practical and hands-on, with participants following along in real time on Google Cloud.
