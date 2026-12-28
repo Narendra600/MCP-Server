@@ -1,0 +1,33 @@
+Based on the meeting, here is the step-by-step setup required for MCP server on Kubernetes:
+
+Step 1: Prerequisites
+You need a Google Cloud account (paid account required). Minimum 6 vCPU and 16 GB RAM is needed for the cluster node. A heavy cluster is required because Ollama image is around 12 GB in size.
+
+Step 2: Create a GKE Cluster
+Create a zonal (single zone) GKE cluster on GCP to keep costs low. A standard machine with 16 GB memory is used. The cluster creation takes around 2-3 minutes.
+
+Step 3: Connect to the Cluster
+After cluster creation, get credentials and connect to the cluster. You can connect via UI or CLI command from Google Cloud Shell.
+
+Step 4: Clone the Repository
+Create a working folder, then git clone the project repo (local-ai setup). Navigate inside the cloned folder.
+
+Step 5: Install Ollama (Local LLM)
+Execute the shell script (zonal-cluster.sh) after giving it execute permission using chmod +x. This will create an Ollama Deployment with 8 GB memory limit and a Service inside the Kubernetes cluster. Ollama image download takes around 5-10 minutes as it is approximately 12 GB.
+
+Step 6: Verify Ollama
+Use kubectl get deployment and kubectl get pod to verify Ollama is running. Wait until the pod status is Running.
+
+Step 7: Create Cluster Secrets and CRDs
+Create required Kubernetes secrets and Custom Resource Definitions (CRDs) needed for the agent setup.
+
+Step 8: Install Kagent (Control Plane)
+Deploy the Kagent control plane, which is the Agentic AI framework for Kubernetes. Kagent manages and controls all AI agents running inside the cluster.
+
+Step 9: Configure and Run the Model
+Run the LLM model (like Llama or Gemma) through Ollama inside the cluster. If a model version is outdated or not found, upgrade it using the upgrade command and update the model config file accordingly.
+
+Step 10: Deploy the MCP Agent
+Deploy the MCP server agent with its defined role. Each agent has its own separate role inside the cluster. Verify deployment using kubectl get pod and port-forward if needed for local testing.
+
+Key Note: All commands are available in the official Kagent documentation, so memorizing them is not required.
