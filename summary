@@ -1,0 +1,19 @@
+Here is a summary of the session:
+
+The session was conducted by Vikas from CloudDevOpsHub and focused on MCP (Model Context Protocol) servers on Kubernetes using Kagent for Agentic AI.
+
+Key topics covered:
+
+Introduction to MCP: Vikas explained that MCP is a centralized protocol that connects AI with multiple applications (like Instagram, LinkedIn, WhatsApp, etc.) from a single place. Without MCP, every query goes directly to the LLM server, consuming more tokens. With MCP, information is stored centrally, reducing token consumption significantly.
+
+Local AI Agent: The intent of the session was to build a local AI agent rather than using cloud-based AI services like OpenAI. The benefit of a local agent is cost control, data privacy, and keeping sensitive information within your own cluster.
+
+Kagent: Vikas introduced Kagent as an open-source platform designed for DevOps and platform engineers to run AI agents inside Kubernetes. It is the primary tool for Agentic AI on Kubernetes, with only one competitor in the market. Different agents can be created with different roles, similar to hiring people with different skill sets for a project.
+
+Tools Used: Ollama was introduced as the local LLM model tool to be installed inside the Kubernetes cluster. The image size is approximately 12 GB.
+
+Practical Setup: Vikas started the hands-on session by creating a GKE (Google Kubernetes Engine) zonal cluster on GCP (Google Cloud Platform) with a single node and 16 GB memory machine. He cloned a GitHub repository containing setup scripts, created a folder, and executed a shell script to create the cluster. A single-node cluster was chosen to keep costs low for the practical session.
+
+Next Steps: After the cluster creation, the plan was to deploy Ollama as a Kubernetes Deployment with 8 GB memory and create a Service for it.
+
+The session emphasized hands-on learning over theory, encouraging participants to follow along on Google Cloud rather than just watching.
