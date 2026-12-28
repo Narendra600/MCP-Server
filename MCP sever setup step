@@ -40,3 +40,10 @@ Key Note: All commands are available in the official Kagent documentation, so me
 Scalability and agent management: Multiple agents with different roles can be deployed and managed inside the Kubernetes cluster. Each agent has its own role, similar to hiring different people with different skills for a project. This kind of multi-agent orchestration is best handled in Kubernetes.
 
 In short, the GKE cluster is needed because the AI model is too heavy for local machines, Kagent only runs on Kubernetes, and it provides a production-like, secure, and scalable environment for the MCP server to operate properly.
+
+
+
+
+Concept of Multiple Agents Still Covered: Vikas did explain that within a single Kagent setup, you can create multiple agents with different roles, similar to hiring different people with different skill sets for a project. So the concept of multiple agents was addressed, just not through multiple separate cluster setups.
+
+In short, one setup was done to keep it simple, cost-effective, and practical for the learning environment, while the concept of multiple agents working within that single setup was still demonstrated.
