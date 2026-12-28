@@ -1,0 +1,17 @@
+Here are the main topics discussed in this meeting:
+
+Introduction to MCP (Model Context Protocol): The session explained what MCP is, describing it as a centralized system that connects AI with multiple different applications and data sources. The analogy used was a WhatsApp group where information is centralized, reducing the need to query the AI model repeatedly and saving token consumption.
+
+Local AI Agent vs Cloud-based AI: The discussion covered the benefits of running a local AI agent, including cost control, data privacy, and keeping sensitive information within your own environment rather than sending it to external providers.
+
+Kagent - Agentic AI on Kubernetes: Kagent was introduced as an open-source tool designed for DevOps and platform engineers to run AI agents inside Kubernetes. It was described as the primary tool for Agentic AI in production Kubernetes environments, with almost no direct competitor in the market.
+
+Ollama: The tool Ollama was mentioned as the local LLM model that will be installed and run inside the Kubernetes cluster, with approximately 11 GB in size and 8 GB memory allocation.
+
+GKE Cluster Setup on GCP: A practical hands-on session was conducted where a Google Kubernetes Engine (GKE) zonal cluster was created on Google Cloud Platform. The cluster was set up with a single node to keep costs low, using a standard machine with 16 GB memory.
+
+Architecture and Agent Roles: The concept of different AI agents having different roles within a Kubernetes cluster was discussed, similar to hiring people with different skill sets for a project.
+
+Cost Considerations: Throughout the session, cost implications of token consumption, single-zone vs multi-zone clusters, and local vs cloud-based model usage were discussed.
+
+Practical Setup Steps: Steps including git cloning the repository, running shell scripts to create the cluster, setting permissions, and deploying Ollama as a Kubernetes deployment were demonstrated live.
