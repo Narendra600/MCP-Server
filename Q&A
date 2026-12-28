@@ -1,0 +1,22 @@
+Here are scenario-based questions and answers based on the last 60 minutes of the session:
+
+Q1: What is MCP and why is it important in Agentic AI?
+A1: MCP (Model Context Protocol) is a centralized system that connects AI with multiple applications. Without MCP, every query goes directly to the LLM, consuming more tokens. With MCP, information is stored centrally, so repeated queries are answered from MCP itself without hitting the LLM every time, saving cost and compute.
+
+Q2: What is Kagent and why is it used?
+A2: Kagent is an open-source platform designed for DevOps and platform engineers to run AI agents inside Kubernetes. It allows different agents with different roles to work within the same Kubernetes cluster, similar to hiring different people with different skill sets for different tasks.
+
+Q3: Why was Ollama installed inside Kubernetes instead of using OpenAI directly?
+A3: Ollama is a local LLM tool. By installing it inside the Kubernetes cluster, all data stays private and processing happens internally. This avoids sending sensitive data to external cloud LLM providers and reduces recurring token costs.
+
+Q4: What problem occurred when running the old version of the agent setup?
+A4: The old code (about 3 months old) had a model configuration mismatch. The provider URL and model version had changed. The agent controller was also failing because the new version of Kagent introduced a database dependency that was not present in the older setup, requiring a fresh installation with the updated approach.
+
+Q5: What is a CRD in Kubernetes context?
+A5: CRD stands for Custom Resource Definition. It allows you to extend Kubernetes with custom resources, enabling tools like Kagent to define their own resource types within the cluster.
+
+Q6: Why was a single-zone GKE cluster created instead of multi-zone?
+A6: A single-zone cluster was created to minimize cost during the practical session. A multi-zone cluster would multiply the cost by the number of zones. For production, multi-zone is recommended, but for learning purposes, single-zone is sufficient.
+
+Q7: What is the key lesson about working with fast-changing AI tools?
+A7: Since AI tools update every few weeks or months, you should always refer to official documentation rather than memorizing commands. The session itself demonstrated this when a 3-month-old setup no longer worked due to version changes.
